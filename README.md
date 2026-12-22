@@ -1,4 +1,4 @@
-![Phiranha concept art. A little piranha in a red beanie fishes from a wooden pier overlooking a sunlit tropical bay.](./banner.jpg)
+![The Phiranha angler in Blender, shown as a wireframe mesh, a clay render with fishing gear, and a textured character in a red beanie.](./banner.jpg)
 
 ## Hello from the pier!
 
