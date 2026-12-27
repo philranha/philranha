@@ -1,4 +1,4 @@
-![The Phiranha angler in Blender, shown as a wireframe mesh, a clay render with fishing gear, and a textured character in a red beanie.](./banner.jpg)
+![Five outfits for the Phiranha angler, rendered in Blender: pond master, vacationer, angler, reed walker and water wizard.](./552e8939-d4ea-4e79-9a83-df7f7b1692b8.jpg)
 
 ## Hello from the pier!
 
